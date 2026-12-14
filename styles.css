@@ -1,0 +1,869 @@
+/* ==========================================================
+   1. PAGE
+   ========================================================== */
+
+body {
+    background: radial-gradient(ellipse at bottom, #1b2f7a 0%, #010d35 70%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #c6d3f3;
+    line-height: 1.75;
+    letter-spacing: 0.2px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+
+/* ==========================================================
+   2. TYPOGRAPHY
+   ========================================================== */
+
+/* ---------- Headings (shared) ---------- */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Oswald', sans-serif;
+    line-height: 1.2;
+    margin-top: 0;
+    text-wrap: balance;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    color: #dfa1a1;
+    text-shadow:
+        0 0 10px rgba(92, 135, 255, 0.2),
+        0 0 30px rgba(50, 100, 255, 0.12);
+}
+
+/* SECTION HEADINGS */
+
+h2 {
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 600;
+    color: #6792f7;
+    letter-spacing: -0.5px;
+    margin-bottom: 20px;
+}
+
+/* SUBHEADINGS */
+
+h3 {
+    font-size: 27px;
+    font-weight: 500;
+    color: #8c9ac0;
+    margin-bottom: 14px;
+        h3:hover {
+            font-size: 26px;
+            font-weight: 300;
+            color: #c1c8df;
+        }
+}
+
+h4 {
+    position: relative;
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: #3e0cf1;
+    left: 5%;
+}
+
+h5 {
+    font-size: 30px;
+    color: #c70fc7;
+}
+
+ h6 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #6379d8;
+}
+
+/* ---------- Paragraphs ---------- */
+
+p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.9;
+    color: #a775b6;
+    margin-bottom: 20px;
+    max-width: 750px;
+}
+
+/* ---------- Strong and emphasized text ---------- */
+
+/* STRONG TEXT */
+
+strong, b {
+    font-weight: 700;
+}
+
+/* EMPHASIZED TEXT */
+
+em, i {
+    color: #a615c4ea;
+}
+
+/* ---------- Links ---------- */
+
+a {
+    color: #57045f;
+    text-decoration: none;
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+a:hover {
+    color: #f77171;
+    text-shadow: 0 0 12px rgba(100, 145, 255, 0.5);
+}
+
+
+
+/* ---------- Buttons ---------- */
+
+button, .btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+
+button:hover, .btn:hover {
+    letter-spacing: 1.5px;
+}
+
+/* ---------- Labels and small titles ---------- */
+
+label, .label, .subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #829fff;
+}
+
+/* ---------- Lists ---------- */
+
+.nav-links {
+    display: flex;
+    position: relative;
+    left: 45%;
+    top: 20px;
+}
+
+
+/* ==========================================================
+   3. HEADER AND NAVIGATION
+   ========================================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 60px;
+    width: 120px;
+    filter: brightness(2.0);
+        img:hover {
+            height: 70px;
+            width:130px
+        }
+}
+
+header {
+    background-color: #020b29;
+    height: 60px;
+    display: flex;
+    background: transparent;
+    text-align: center;
+        a {
+            color: #1387b4;
+            position: relative;
+            padding: 12px;
+            font-size: medium;
+        }
+            a:hover {
+                color: #c512a7;
+                position: relative;
+                font-size: large;
+            }
+}
+
+/* ==========================================================
+   4. HERO
+   ========================================================== */
+
+.hero {
+    position: relative;
+    height: 510px;
+    overflow: hidden;
+}
+
+.hero-text {
+    position: relative;
+    top: 0;
+    font-size: x-large;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 0 8vw;
+    z-index: 2;
+    color: #acabab;
+}
+
+.hero canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.homestuff p {
+    font-size: 36px;
+    color: #07d4d4;
+    text-align: center;
+}
+
+/* ==========================================================
+   5. ABOUT
+   ========================================================== */
+
+.about {
+    padding: 60px 8vw;
+    display: block;
+    gap: 14px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+        img {
+            border: 2px solid rgb(39, 171, 211);
+        }
+}
+
+.about p {
+    font-size: 25px;
+    color: #9baff1;
+}
+
+.aboutpics {
+    padding: 60px 8vw;
+    display: flex;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.abouttext p {
+    font-size: 32px;
+    color: #269bdf;
+    text-align: center;
+        u {
+    font-size: 32px;
+    color: #6f0379;
+    }
+}
+
+
+/* ==========================================================
+   6. SKILLS
+   ========================================================== */
+
+.skills {
+    padding: 60px 8vw;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.skills > :not(.skills-group) {
+    grid-column: 1 / -1;
+}
+
+.skills-group {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 24px;
+    min-width: 0;
+        ul {
+    color: #a74f89;
+    padding-left: 25px;
+    line-height: 2;
+    }
+            li {
+                font-size: 16px;
+                padding-left: 5px;
+                margin-bottom: 7px;
+            }
+                li:hover {
+                    font-size: 20px;
+                    padding-left: 8px;
+                    margin-bottom: 10px;
+                }
+}
+
+.skills-group img {
+    display: block;
+    width: 100% !important;
+    max-width: 220px;
+    height: auto;
+    border-radius: 10px;
+    margin: 8px 0 20px;
+}
+
+
+/* ==========================================================
+   7. VIDEO
+   ========================================================== */
+
+.video-wrap {
+    position: relative;
+    width: 60%;
+    left: 2%;
+    height: 750px;
+    margin: 20px auto;
+    border-radius: 14px;
+    background:transparent;
+}
+
+.video-wrap video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ==========================================================
+   8. PROJECTS AND SLIDESHOWS
+   ========================================================== */
+
+.projects {
+    padding: 60px 8vw;
+}
+
+/* ---------- Slideshow: website screenshots (.slideshow / .slide) ---------- */
+
+.slideshow {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    aspect-ratio: 16 / 9;
+    margin: 40px auto;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+/* ---------- Slideshow: two pictures (.slidy / .slyde) ---------- */
+
+.slidy {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+    margin: 20px auto;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #010d35;
+}
+
+.slyde {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    z-index: 1;
+    transition: opacity 1s ease 1s;
+}
+
+.slyde.active {
+    opacity: 1;
+    z-index: 2;
+    transition-delay: 0s;
+}
+
+ .contactus p {
+    font-size: 32px;
+    color: rgb(72, 221, 184);
+    text-align: center;
+ }
+
+/* ==========================================================
+   9. FOOTER
+   ========================================================== */
+
+footer {
+    color: #d4cfcf;
+    height: 40px;
+}
+
+.site-footer {
+    color: #d4cfcf;
+    padding: 48px 24px 24px;
+    gap: 0px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ---------- Footer brand ---------- */
+
+.footer-brand { display: flex; align-items: center; gap: 10px; }
+.footer-logo { height: 32px; width: auto; }
+.footer-brand p { color: #59e7e7; font-weight: 600; font-size: 1.1rem; }
+
+/* ---------- Footer links ---------- */
+
+.footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+.footer-links a { color: #C9CFDB; font-size: 0.95rem; transition: color 0.2s ease; }
+.footer-links a:hover { color: #D4A73C; }
+
+/* ---------- Footer contact ---------- */
+
+.footer-contact p { margin: 4px 0; }
+.footer-contact a { color: #C9CFDB; }
+.footer-contact a:hover { color: #ec1bd1; }
+
+/* ---------- Footer images and bottom bar ---------- */
+
+.site-footer img {
+    width: 60px;
+    height: 46px;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #c0c0be;
+}
+
+
+/* ==========================================================
+   10. RESPONSIVE
+   ========================================================== */
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 700px) {
+    .skills {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 0 12px;
+        flex-wrap: wrap;
+        height: auto;
+        min-height: 70px;
+    }
+
+    .logo img {
+        height: 44px;
+        width: auto;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 0.85rem;
+    }
+
+    .aboutpics {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+
+    .skills,
+    .projects {
+        padding: 40px 6vw;
+    }
+}
+
+@media (max-width: 600px) {
+    .video-wrap {
+        width: 100%;
+        left: 0;
+        height: 70vh;
+    }
+}
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 30px;
+        letter-spacing: -0.5px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
+
+
+/* ==========================================================
+   11. ACCESSIBILITY
+   ========================================================== */
+
+/* RESPECT REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* ==========================================
+   BLACKICE TECH - TEXT ANIMATION SYSTEM
+   ========================================== */
+
+
+/* 1. H1 - NEON GLOW */
+
+h1 {
+    animation: neonGlow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neonGlow {
+    from {
+        text-shadow:
+            0 0 5px #f150c9,
+            0 0 10px #97165d,
+            0 0 20px #b30808;
+    }
+
+    to {
+        text-shadow:
+            0 0 10px #3b0303,
+            0 0 25px #460453,
+            0 0 45px #051d6d;
+    }
+}
+
+
+/* 2. H2 - WAVE MOVEMENT */
+
+h2 {
+    animation: headingWave 3s ease-in-out infinite;
+}
+
+@keyframes headingWave {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    25% {
+        transform: translateY(-6px);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    75% {
+        transform: translateY(6px);
+    }
+}
+
+
+/* 3. H4 - GLITCH */
+
+h4:hover {
+    animation: glitchMove 0.25s infinite;
+}
+
+@keyframes glitchMove {
+    0%, 100% {
+        transform: translate(0);
+    }
+
+    25% {
+        transform: translate(-3px, 2px);
+    }
+
+    50% {
+        transform: translate(3px, -2px);
+    }
+
+    75% {
+        transform: translate(-2px, 1px);
+    }
+}
+
+
+/* 4. P - FLOATING TEXT */
+
+p {
+    animation: floatingText 4s ease-in-out infinite;
+}
+
+@keyframes floatingText {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+
+/* 5. SPAN - COLOR SHIFTING */
+
+span {
+    animation: colorShift 5s linear infinite;
+}
+
+@keyframes colorShift {
+    0% {
+        color: #ffffff;
+    }
+
+    25% {
+        color: #00aaff;
+    }
+
+    50% {
+        color: #9b59ff;
+    }
+
+    75% {
+        color: #00ffff;
+    }
+
+    100% {
+        color: #ffffff;
+    }
+}
+
+
+/* 6. H6 - TYPEWRITER EFFECT */
+
+h6 {
+    overflow: hidden;
+    color: rgb(91, 232, 236);
+    white-space: nowrap;
+    border-right: 20px solid #4cf5d9;
+
+    animation:
+        typingEffect 10s steps(25, end) both,
+        cursorBlink 1.0s step-end infinite;
+}
+
+@keyframes typingEffect {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes cursorBlink {
+    25% {
+        border-color: transparent;
+    }
+}
+
+
+/* 7. I - ROTATING / DANCING TEXT */
+
+i {
+    display: inline-block;
+    animation: iconDance 8s ease-in-out infinite;
+}
+
+@keyframes iconDance {
+    0%, 100% {
+        transform: rotate(0deg) translateY(0);
+    }
+
+    25% {
+        transform: rotate(8deg) translateY(-4px);
+    }
+
+    50% {
+        transform: rotate(0deg) translateY(-7px);
+    }
+
+    75% {
+        transform: rotate(-8deg) translateY(-4px);
+    }
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    h1, h2, h4, p, span, h6, i {
+        animation: none !important;
+    }
+}
+
+
+/* ==========================================================
+   PHONE FIXES (new block added at the very bottom)
+   Nothing above this line was changed. Everything below only
+   applies on screens 600px wide or less, and it overrides the
+   earlier rules because it comes last.
+   ========================================================== */
+
+@media (max-width: 600px) {
+
+    /* safety net: stops the page scrolling sideways */
+    html, body {
+        overflow-x: hidden;
+    }
+
+    /* images never wider than their container */
+    img {
+        max-width: 100%;
+    }
+
+    /* header can grow and wrap onto a second line */
+    header,
+    .site-header {
+        flex-wrap: wrap;
+        height: auto;
+        min-height: 60px;
+        padding: 8px 12px;
+    }
+
+    /* nav links: cancel the 45% push and let them wrap */
+    .nav-links {
+        left: 0;
+        top: 0;
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 10px;
+    }
+
+    /* heading sizes */
+    h3 {
+        font-size: 22px;
+    }
+
+    h4 {
+        font-size: 30px;
+        left: 0;
+    }
+
+    h5 {
+        font-size: 22px;
+    }
+
+    h6 {
+        font-size: 18px;
+        border-right-width: 10px;
+    }
+
+    /* big paragraph text */
+    .homestuff p,
+    .abouttext p,
+    .contactus p {
+        font-size: 18px;
+    }
+
+    .abouttext p u {
+        font-size: 18px;
+    }
+
+    /* About section spacing and pictures */
+    .about {
+        padding: 40px 6vw;
+    }
+
+    .aboutpics {
+        flex-direction: column;
+        gap: 24px;
+        padding: 40px 6vw;
+    }
+
+    .aboutpics img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* two-picture slideshow: let the 16:9 shape set the height */
+    .slidy {
+        height: auto;
+    }
+
+    /* footer can grow to fit its content */
+    footer {
+        height: auto;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+}
